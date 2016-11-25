@@ -64,7 +64,7 @@ The different modes and ways to get center :
 <tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="213"><span class="enumElem">Get center from object center vector</span></td><td valign="top" align="center" width = 10>:</td><td valign="top" align="justify">use the object center vector in the "Geo" tab as center coordinates.</td></tr>
 </table>
 
-**Note:** In order for the matrix mode to work, you must use the user option "preserve_scene_data true".
+**Note:** In order for the matrix mode to work, you must use the user option `preserve_scene_data true`.
 
 ### Start <em>[falloffStart]</em> ###
 
