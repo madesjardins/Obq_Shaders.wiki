@@ -1,6 +1,6 @@
 ### 2016-11-25 ###
 
-Online GitHub Wiki pages added.
+Online GitHub Wiki pages added
 
 New build for Arnold 4.2.16.0 - win, linux, osx - SITOA 3.16 & MTOA 1.4.1
 
