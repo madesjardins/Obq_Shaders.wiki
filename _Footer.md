@@ -1,0 +1,1 @@
+Copyright &copy; 2011-2016, ObliqueFX. All Rights Reserved.
