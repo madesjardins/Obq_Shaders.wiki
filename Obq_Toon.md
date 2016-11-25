@@ -93,7 +93,7 @@ Enabled when using options 2 or 3 from the previous parameter. This tells the sh
 
 <table borders="0" cellpadding=0 cellspacing=0>
 <tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="90"><span class="enumElem">Add</span></td><td valign="top" align="center" width = 10>:</td><td valign="top" align="justify">add all the light samples.</td></tr>
-<tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="90"><span class="enumElem">Add (Clamped):: add all the light samples but clamp to one.</span></td></tr>
+<tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="90"><span class="enumElem">Add (Clamped)</span></td><td valign="top" align="center" width = 10>:</td><td valign="top" align="justify">add all the light samples but clamp to one.</span></td></tr>
 <tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="90"><span class="enumElem">Maximum</span></td><td valign="top" align="center" width = 10>:</td><td valign="top" align="justify">use the single greatest light sample.</td></tr>
 <tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="90"><span class="enumElem">Multiply</span></td><td valign="top" align="center" width = 10>:</td><td valign="top" align="justify">multiply them all together.</td></tr>
 </table>
@@ -142,6 +142,7 @@ With this checked, you can render map the gradient or the remapped image of the 
 <hr/>
 
 ## Diffuse/Highlight/Rimlight ##
+
 The diffuse component uses the N dot L of the Lambertian model, the highlight component uses the N dot H of the Blinn-Phong model and the rimlight uses the N dot V to to determine shading. Once this shading is calculated, it is remapped with respect to the <em>Mode</em>.
 
 ### Color <em>[_color]</em> ###
@@ -162,9 +163,9 @@ This will somewhat scale down the span of the lit portion of the object.
 
 ![Coverage](https://raw.githubusercontent.com/madesjardins/Obq_Shaders/master/doc/help_files/images/Obq_Toon_03.jpg)
 
-Fig.7 : Different values of <em>Coverage</em> `= {1.0, 0.5, 0.25, 0.0}`.
+Fig.7 : Different values of `Coverage = {1.0, 0.5, 0.25, 0.0}`.
 
-**Note:** dot = 1-(1-dot)/coverage
+**Note:** `dot = 1-(1-dot)/coverage`
 
 ### Softness <em>[_softness]</em> ###
 
@@ -172,7 +173,7 @@ This will somewhat push highest values down. Use a value of 0 for a classic toon
 
 ![Softness](https://raw.githubusercontent.com/madesjardins/Obq_Shaders/master/doc/help_files/images/Obq_Toon_04.jpg)
 
-Fig.8 : Different values of <em>Softness</em> `= {1.0, 0.5, 0.25, 0.0}`.
+Fig.8 : Different values of `Softness = {1.0, 0.5, 0.25, 0.0}`.
 
 **Note:** `dot = dot/softness`. When used for highlight, if you put 0 here you should use a <em>Coverage of less than 1,</em>
 
