@@ -1,4 +1,4 @@
-### 2016-03-27 ### ###
+### 2016-03-27 ###
 
 `Obq_StereoLens` and `Obq_KettleUVStereoLens` "View Mode" parameters do not conflict with Maya parameter anymore.
 
