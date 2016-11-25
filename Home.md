@@ -8,11 +8,11 @@ The `Obq_Shaders` is a collection of Arnold shaders created by Marc-Antoine Desj
 
 You can download the latest build of the Obq_Shaders from the [GitHub Releases page](https://github.com/madesjardins/Obq_Shaders/releases).
 
-*Please read the [provided documentation](https://github.com/madesjardins/Obq_Shaders/wiki/How-to-Install) for more information on how to install them, thank you.* 
+*Please read the [provided installation documentation](https://github.com/madesjardins/Obq_Shaders/wiki/How-to-Install) for more information on how to install the shaders, thank you.* 
 
 ## About the Shaders ##
 
-The `Obq_Shaders` collection will only grow stronger with the help of its users. Please address your questions, feature requests and bug reports to marcantoinedesjardins(AT)gmail.com or post a new issue on the [OBQ Shaders GitHub Issues page](https://github.com/madesjardins/Obq_Shaders/issues).
+The `Obq_Shaders` collection will only grow stronger with the help of its users. Please address your questions, feature requests and bug reports to [marcantoinedesjardins@gmail.com](mailto:marcantoinedesjardins@gmail.com) or post a new issue on the [OBQ Shaders GitHub Issues page](https://github.com/madesjardins/Obq_Shaders/issues).
 
 Special thanks to [Andrew Hazelden](http://www.andrewhazelden.com/blog) for his constant effort in providing Maya and C4D templates and all the Solidangle team for their work.
 
