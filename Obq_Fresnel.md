@@ -72,7 +72,7 @@ To add a preset :
 <li>Open the script editor and look for the line "# INFO : [arnold] IOR RGB Form:".</li>
 <li>The 2 following lines contains the RGB values for both eta (n) and k.</li>
 <li>If you want the strings values, simply open the file in a text editor.</li>
-<li>Edit the `Obq_Fresnel.spdl` template file. (This is for Softimage, but should be similar in Maya and Houdini)</li>
+<li>Edit the Softimage "Obq_Fresnel.spdl" template file. In Maya the Obq Shaders .mtd file and the "Obq_FresnelTemplate.py" AE template files need to be edited. In Houdini the Obq Shaders .mtd file is edited.</li>
 <li>Look for the "preset" parameter declaration and increment the maximum value (remember it too, this is your preset number).</li>
 <li>Look for the "preset" combo box declaration and add your preset name and preset number in there.</li>
 <li>Look for the "btnLoadPreset_OnClicked()" function. Add a condition for that new preset number (you can copy+paste a previous preset and change the values).</li>
