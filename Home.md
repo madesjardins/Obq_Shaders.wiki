@@ -1,10 +1,8 @@
-![OBQ Shaders banner](https://raw.githubusercontent.com/madesjardins/Obq_Shaders/master/doc/images/banner.jpg)
+![OBQ Shaders Banner](https://raw.githubusercontent.com/madesjardins/Obq_Shaders/master/doc/images/banner.jpg)
 
 # Welcome to the Obq_Shaders wiki! #
 
-The `Obq_Shaders` is a collection of Arnold shaders created by Marc-Antoine Desjardins at [Oblique FX](http://www.obliquefx.com/).
-
-Click the **[Pages Tab](_pages)** to start browsing the full Wiki contents.
+The `Obq_Shaders` is a collection of Arnold shaders created by Marc-Antoine Desjardins at [Oblique FX](http://www.obliquefx.com/). Click the **[Pages Tab](_pages)** to start browsing the full Wiki contents.
 
 ## About ##
 
