@@ -188,7 +188,7 @@ This is the value that drives the thickness of the lines (ratio bright vs dark).
 
 This is the coordinates that drives the orientation of the lines. The lines are perpendicular to V axis in UV space (Y axis in XYZ).
 
-**Note:**Only the first 2 coordinates (XY) of the vector will be used. If the dots are not enabled, than only Y is used.
+**Note:** Only the first 2 coordinates (XY) of the vector will be used. If the dots are not enabled, than only Y is used.
 
 ### Use average RGB instead of luminance <em>[use_average_rgb]</em> ###
 
@@ -203,4 +203,3 @@ A linear interpolation mix between the etching result (0.0) and the shading inpu
 ## AOVs ##
 
 Two (2) AOVs are also available : a grayscale matte of the bright component and the <em>shading input</em>.
-
