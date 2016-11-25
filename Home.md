@@ -21,4 +21,46 @@ The help files are in great need of your nice renders. If you're using an `Obq_S
 
 For a list of revisions to the `Obq_Shaders` check out the [News page](https://github.com/madesjardins/Obq_Shaders/wiki/News).
 
+## Node Reference ##
 
+* Obq_AngularCamera
+* Obq_Atmosphere
+* Obq_Bend4Stereo
+* Obq_CameraProjectionSpace
+* Obq_ChangeRange
+* Obq_Color
+* Obq_ColorspaceConverter
+* Obq_Environment
+* Obq_Etching
+* Obq_Fresnel
+* Obq_Fresnel2Standards
+* Obq_Hair
+* Obq_IESLightFilter
+* Obq_KettleUVStereoLens
+* Obq_LensDistortion
+* Obq_LightSaturationFilter
+* Obq_MeasuredMaterial
+* Obq_MessageGet
+* Obq_MessageSet
+* Obq_MessageStore
+* Obq_NodeInfo
+* Obq_Opacity
+* Obq_RandomColor
+* Obq_RandomID
+* Obq_RayDepth
+* Obq_RGBComEmit
+* Obq_RGBComLightFilter
+* Obq_Root2Tip
+* Obq_SetAlpha
+* Obq_Shadow
+* Obq_Simbiont
+* Obq_SpectrumColor
+* Obq_StereoLens
+* Obq_SurfaceEnvironment
+* Obq_Thickness
+* Obq_Toon
+* Obq_ToonSimple
+* Obq_TransformShadingPoint
+* Obq_TransformUV
+* Obq_UVRemapLensDistortion
+* Obq_VolumeThickness
