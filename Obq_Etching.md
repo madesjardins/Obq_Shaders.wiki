@@ -48,7 +48,7 @@ This corresponds to the maximum value of the sine wave, meaning that when the sh
 
 If enabled, the <em>bright color</em> is multiplied by the shading input's normalized color.
 
-**Note:**To determine the shading input's normalized color, an RGB to HSV conversion is done, the V value is then set to 1.0 and an HSV to RGB conversion is done.
+**Note:** To determine the shading input's normalized color, an RGB to HSV conversion is done, the V value is then set to 1.0 and an HSV to RGB conversion is done.
 
 <hr/>
 
