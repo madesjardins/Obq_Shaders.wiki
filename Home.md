@@ -12,7 +12,7 @@ Special thanks to [Andrew Hazelden](http://www.andrewhazelden.com/blog) for his 
 
 The help files are in great need of your nice renders. If you're using an `Obq_Shader` and want to show your work, please send me a render along with a render tree screenshot and some infos (artist, description, machine, settings, render times).
 
-## News ##
+## Development News ##
 
 [2016-03-27]
 
@@ -23,44 +23,44 @@ For a list of revisions to the `Obq_Shaders` check out the [News page](https://g
 
 ## Node Reference ##
 
-* Obq_AngularCamera
-* Obq_Atmosphere
-* Obq_Bend4Stereo
-* Obq_CameraProjectionSpace
-* Obq_ChangeRange
-* Obq_Color
-* Obq_ColorspaceConverter
-* Obq_Environment
-* Obq_Etching
-* Obq_Fresnel
-* Obq_Fresnel2Standards
-* Obq_Hair
-* Obq_IESLightFilter
-* Obq_KettleUVStereoLens
-* Obq_LensDistortion
-* Obq_LightSaturationFilter
-* Obq_MeasuredMaterial
-* Obq_MessageGet
-* Obq_MessageSet
-* Obq_MessageStore
-* Obq_NodeInfo
-* Obq_Opacity
-* Obq_RandomColor
-* Obq_RandomID
-* Obq_RayDepth
-* Obq_RGBComEmit
-* Obq_RGBComLightFilter
-* Obq_Root2Tip
-* Obq_SetAlpha
-* Obq_Shadow
-* Obq_Simbiont
-* Obq_SpectrumColor
-* Obq_StereoLens
-* Obq_SurfaceEnvironment
-* Obq_Thickness
-* Obq_Toon
-* Obq_ToonSimple
-* Obq_TransformShadingPoint
-* Obq_TransformUV
-* Obq_UVRemapLensDistortion
-* Obq_VolumeThickness
+* [Obq_AngularCamera](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_AngularCamera)
+* [Obq_Atmosphere](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Atmosphere)
+* [Obq_Bend4Stereo](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Bend4Stereo)
+* [Obq_CameraProjectionSpace](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_CameraProjectionSpace)
+* [Obq_ChangeRange](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_ChangeRange)
+* [Obq_Color](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Color)
+* [Obq_ColorspaceConverter](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_ColorspaceConverter)
+* [Obq_Environment](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Environment)
+* [Obq_Etching](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Etching)
+* [Obq_Fresnel](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Fresnel)
+* [Obq_Fresnel2Standards](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Fresnel2Standards)
+* [Obq_Hair](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Hair)
+* [Obq_IESLightFilter](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_IESLightFilter)
+* [Obq_KettleUVStereoLens](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_KettleUVStereoLens)
+* [Obq_LensDistortion](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_LensDistortion)
+* [Obq_LightSaturationFilter](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_LightSaturationFilter)
+* [Obq_MeasuredMaterial](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_MeasuredMaterial)
+* [Obq_MessageGet](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_MessageGet)
+* [Obq_MessageSet](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_MessageSet)
+* [Obq_MessageStore](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_MessageStore)
+* [Obq_NodeInfo](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_NodeInfo)
+* [Obq_Opacity](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Opacity)
+* [Obq_RandomColor](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_RandomColor)
+* [Obq_RandomID](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_RandomID)
+* [Obq_RayDepth](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_RayDepth)
+* [Obq_RGBComEmit](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_RGBComEmit)
+* [Obq_RGBComLightFilter](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_RGBComLightFilter)
+* [Obq_Root2Tip](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Root2Tip)
+* [Obq_SetAlpha](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_SetAlpha)
+* [Obq_Shadow](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Shadow)
+* [Obq_Simbiont](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Simbiont)
+* [Obq_SpectrumColor](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_SpectrumColor)
+* [Obq_StereoLens](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_StereoLens)
+* [Obq_SurfaceEnvironment](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_SurfaceEnvironment)
+* [Obq_Thickness](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Thickness)
+* [Obq_Toon](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Toon)
+* [Obq_ToonSimple](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_ToonSimple)
+* [Obq_TransformShadingPoint](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_TransformShadingPoint)
+* [Obq_TransformUV](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_TransformUV)
+* [Obq_UVRemapLensDistortion](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_UVRemapLensDistortion)
+* [Obq_VolumeThickness](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_VolumeThickness)
