@@ -8,7 +8,7 @@ Here is a step by step guide to help artists install and use the Obq_Shaders wit
 
 [https://github.com/madesjardins/Obq_Shaders/releases](https://github.com/madesjardins/Obq_Shaders/releases)
 
-</hr>
+***
 
 **Step 2.**  Install the shader resources:
 
@@ -49,7 +49,7 @@ Copy all of the file that are inside the `Obq_Shaders/cinema4d/res/strings_us/de
     /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/res/strings_us/description
 
 
-</hr>
+***
 
 **Step 3.**  Add the Arnold bin folder to your system environment `$PATH` (macOS) or `%PATH%` (Windows) variable:
 
@@ -63,7 +63,7 @@ Copy all of the file that are inside the `Obq_Shaders/cinema4d/res/strings_us/de
 
 Having Arnold's kick program in your PATH variable will allow you to render Arnold `.ass` scene exports from Cinema4D using the `kick.exe` program from the terminal. This set up also makes it easier to use the C4DtoA provided Arnold standalone program from inside a render farm controller program.
 
-</hr>
+***
 
 **Step 4.**  Add the C4DtoA shaders folder to an `ARNOLD_PLUGIN_PATH` environment variable so the shader libraries can be located correctly:
 
@@ -75,11 +75,11 @@ Having Arnold's kick program in your PATH variable will allow you to render Arno
 
     $ARNOLD_PLUGIN_PATH=/Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/shaders
     
-</hr>
+***
 
 **Step 5.**  Check that Arnold is licensed and active by opening a command prompt window and typing `kick -licensecheck`. This will let you see if Arnold Standalone,which comes with C4DtoA is set up and installed correctly.
 
-</hr>
+***
 
 **Step 6.**  Restart Cinema4D.
 
