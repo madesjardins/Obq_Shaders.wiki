@@ -39,6 +39,7 @@ For a list of revisions to the `Obq_Shaders` check out the [News page](https://g
 
 * [How to Install](https://github.com/madesjardins/Obq_Shaders/wiki/How-to-Install)
 * [Getting Started with Obq_Shaders in C4DtoA](https://github.com/madesjardins/Obq_Shaders/wiki/Getting-Started-with-Obq_Shaders-in-C4DtoA)
+* [Getting Started with Obq_Shaders in MtoA](https://github.com/madesjardins/Obq_Shaders/wiki/Getting-Started-with-Obq_Shaders-in-MtoA)
 * [News](https://github.com/madesjardins/Obq_Shaders/wiki/News)
 
 ## Node Reference ##
