@@ -1,3 +1,9 @@
+### 2016-11-25 ###
+
+Online GitHub Wiki pages added.
+
+New build for Arnold 4.2.16.0 - win, linux, osx - SITOA 3.16 & MTOA 1.4.1
+
 ### 2016-03-27 ###
 
 `Obq_StereoLens` and `Obq_KettleUVStereoLens` "View Mode" parameters do not conflict with Maya parameter anymore.
