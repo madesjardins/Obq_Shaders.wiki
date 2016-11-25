@@ -8,4 +8,4 @@ Color RGBA
 
 ### Synopsis ###
 
-**Warning:** This node is depricated and has been replaced by `Obq_LensDistortion` in the shader globals.
+**Warning:** This node is deprecated and has been replaced by `Obq_LensDistortion` in the shader globals.
