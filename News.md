@@ -6,7 +6,7 @@
 
 ### 2015-11-07 ###
 
-Versions have chaned from Softimage vXXX to Arnold aW.X.Y.Z.
+Versions have changed from Softimage vXXX to Arnold aW.X.Y.Z.
 
 INT parameters representing drop down menu have been changed to ENUM, this will break previous versions.
 
