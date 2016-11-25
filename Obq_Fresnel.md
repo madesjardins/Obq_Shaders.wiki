@@ -40,7 +40,7 @@ Different value input mode.
 <tr><td width=15> </td><td width=20 valign="top" align="center">&bull;</td><td valign="top" align="left" width="178"><span class="enumElem">File</span></td><td valign="top" align="center" width = 10>:</td><td valign="top" align="justify">load a file containing wavelengths and their respective refractive indices and extinction coefficients, respectively n [eta] and k. You can load comma-separated values (.csv), tab-separated values (.txt) and pbrt's .spd.</td></tr>
 </table>
 
-**Warning:**Hitting the load preset button to update old `Obq_Fresnel` will change the look.
+**Warning:** Hitting the load preset button to update old `Obq_Fresnel` will change the look.
 
 ### Input Type <em>[inputType]</em> ###
 
@@ -59,7 +59,7 @@ There are 2 different custom input types :
 
 Material presets with their values.
 
-**Warning:**Presets are now loaded using the load button.
+**Warning:** Presets are now loaded using the load button.
 
 To add a preset :
 
@@ -87,15 +87,15 @@ To add a preset :
 
 You can browse for a ior files. While .csv and .txt contains both n and k or only n, spds only contains one of them at a time. Gold, for example, would have a file "Au.eta.spd" for n and a "Au.k.spd" for k. Loading one of them will automatically load the other if it exists.
 
-**Note:**This parameter is available in file mode.
+**Note:** This parameter is available in file mode.
 
 ### Lambda <em>[lambdasStr]</em> ###
 
 A string representing the sampled wavelenghts.
 
-**Note:**This parameter and the following 2 are available in custom mode with string spd input type.
+**Note:** This parameter and the following 2 are available in custom mode with string spd input type.
 
-**Note:**You can copy the content of a spd file to the proper string parameters. In file mode, when using the verbose "warning+info" mode, the log will show the string values of the loaded file. This is quite practicle if you want to add a new preset.
+**Note:** You can copy the content of a spd file to the proper string parameters. In file mode, when using the verbose "warning+info" mode, the log will show the string values of the loaded file. This is quite practicle if you want to add a new preset.
 
 ### Eta (n) <em>[etasStr]</em> ###
 
@@ -116,7 +116,7 @@ Depending on the origin of the file, wavelenghts units will usually be :
 
 You have to select the appropriate one.
 
-**Warning:**A warning will be issued if the shader thinks you selected the wrong units.
+**Warning:** A warning will be issued if the shader thinks you selected the wrong units.
 
 <hr/>
 
@@ -155,7 +155,7 @@ The fresnel implementation used for evaluation :
 
 This approximates the fresnel coefficient for a rough surface using a GTX normal distribution function.
 
-**Warning:**You should use this parameter with the LUT enable only.
+**Warning:** You should use this parameter with the LUT enable only.
 
 ### Ratio of polarized Fs/Fp <em>[ratioFsFp]</em> ###
 
@@ -214,9 +214,9 @@ The distance [0,1] between 2 samples in the rough LUT. This will produce a LUT w
 
 Normally, the complex IOR spectral data is transformed into 2 CIE XYZ coordinates and then converted into 2 RGB values representing a complex index of refraction, not a color. These RGB values (eta and k) are then used in the complex fresnel equations. When you enable this option, the fresnel term for every spectral entries is calculated and the result is transformed into a CIE XYZ coordinate and then converted into a RGB value representing a color. This should give very slightly better results.
 
-**Note:**This option is only available for metals.
+**Note:** This option is only available for metals.
 
-**Warning:**This is longer to process and should always be used with a LUT.
+**Warning:** This is longer to process and should always be used with a LUT.
 
 <hr/>
 
@@ -259,4 +259,3 @@ Modifies the saturation using a certain operation.
 ### Saturation Operation<em>[saturationOp]</em> ###
 
 Uses this operation to affect the saturation by the saturation modifier.
-
