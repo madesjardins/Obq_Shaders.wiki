@@ -20,8 +20,6 @@ Special thanks to [Andrew Hazelden](http://www.andrewhazelden.com/blog) for his 
 
 The help files are in great need of your nice renders. If you're using an Obq_Shader and want to show your work, please send me a render along with a render tree screenshot and some infos (artist, description, machine, settings, render times).
 
-
-
 ## Development News ##
 
 [2016-11-25]
@@ -36,6 +34,12 @@ The help files are in great need of your nice renders. If you're using an Obq_Sh
 - 3DE distortion models do not conflict anymore. (LDPK 1.8.1)
 
 For a list of revisions to the `Obq_Shaders` check out the [News page](https://github.com/madesjardins/Obq_Shaders/wiki/News).
+
+## General Topics ##
+
+* [How to Install](https://github.com/madesjardins/Obq_Shaders/wiki/How-to-Install)
+* [Getting Started with Obq_Shaders in C4DtoA](https://github.com/madesjardins/Obq_Shaders/wiki/Getting-Started-with-Obq_Shaders-in-C4DtoA)
+* [News](https://github.com/madesjardins/Obq_Shaders/wiki/News)
 
 ## Node Reference ##
 
