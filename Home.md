@@ -4,19 +4,21 @@
 
 The `Obq_Shaders` is a collection of Arnold shaders created by Marc-Antoine Desjardins at [Oblique FX](http://www.obliquefx.com/). Click the **[Pages Tab](_pages)** to start browsing the full Wiki contents.
 
-## About ##
+## Download the Latest Build ##
 
-The `Obq_Shaders` collection will only grow stronger with the help of its users. Please address your questions, feature requests and bug reports to **marcantoinedesjardins(AT)gmail.com** or post a new issue on the [OBQ Shaders GitHub Issues page](https://github.com/madesjardins/Obq_Shaders/issues).
+You can download the latest build of the Obq_Shaders from the [GitHub Releases page](https://github.com/madesjardins/Obq_Shaders/releases).
+
+*Please read the [provided documentation](https://github.com/madesjardins/Obq_Shaders/wiki/How-to-Install) for more information on how to install them, thank you.* 
+
+## About the Shaders ##
+
+The `Obq_Shaders` collection will only grow stronger with the help of its users. Please address your questions, feature requests and bug reports to marcantoinedesjardins(AT)gmail.com or post a new issue on the [OBQ Shaders GitHub Issues page](https://github.com/madesjardins/Obq_Shaders/issues).
 
 Special thanks to [Andrew Hazelden](http://www.andrewhazelden.com/blog) for his constant effort in providing Maya and C4D templates and all the Solidangle team for their work.
 
 The help files are in great need of your nice renders. If you're using an `Obq_Shader` and want to show your work, please send me a render along with a render tree screenshot and some infos (artist, description, machine, settings, render times).
 
-## Latest Build ##
 
-You can download the latest build of the Obq_Shaders from the [GitHub Releases page](https://github.com/madesjardins/Obq_Shaders/releases).
-
-**Please read the [provided documentation](https://github.com/madesjardins/Obq_Shaders/wiki/How-to-Install) for more information on how to install them, thank you.** 
 
 ## Development News ##
 
