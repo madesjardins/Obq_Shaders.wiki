@@ -1,8 +1,10 @@
 ### 2016-11-25 ###
 
-Online GitHub Wiki pages added
+Fix Illuminant D60 XYZ values.
 
 New build for Arnold 4.2.16.0 - win, linux, osx - SITOA 3.16 & MTOA 1.4.1
+
+Online GitHub Wiki pages added
 
 ### 2016-03-27 ###
 
