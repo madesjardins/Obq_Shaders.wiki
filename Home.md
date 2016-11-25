@@ -2,7 +2,7 @@
 
 # Welcome to the Obq_Shaders wiki! #
 
-The `Obq_Shaders` is a collection of Arnold shaders created by Marc-Antoine Desjardins at [Oblique FX](http://www.obliquefx.com/). Click the **[Pages Tab](_pages)** to start browsing the full Wiki contents.
+The Obq_Shaders is a collection of Arnold shaders created by Marc-Antoine Desjardins at [Oblique FX](http://www.obliquefx.com/). Click the **[Pages Tab](_pages)** to start browsing the full Wiki contents.
 
 ## Download the Latest Build ##
 
