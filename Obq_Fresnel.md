@@ -8,7 +8,7 @@ Color RGB
 
 ### Synopsis ###
 
-`Obq_Fresnel` is a texture node that outputs colored proportion of light reflected/refracted from a surface based on the refractive indices and the extinction coefficients. Note that this shader is particularly useful for getting the right metal reflection color by driving the <em>ks_color</em> port of a standard shader. A lot of presets are available, but you can also import wavelength dependent complex IORs files (.spd, .csv, .txt) or enter them as strings directly. Creation of an energy conserving 2-layers material can also be done by using the <a href="Obq_Fresnel2Standards.html">`Obq_Fresnel2Standards` compound</a>.
+`Obq_Fresnel` is a texture node that outputs colored proportion of light reflected/refracted from a surface based on the refractive indices and the extinction coefficients. Note that this shader is particularly useful for getting the right metal reflection color by driving the <em>ks_color</em> port of a standard shader. A lot of presets are available, but you can also import wavelength dependent complex IORs files (.spd, .csv, .txt) or enter them as strings directly. Creation of an energy conserving 2-layers material can also be done by using the [`Obq_Fresnel2Standards`](https://github.com/madesjardins/Obq_Shaders/wiki/Obq_Fresnel2Standards) compound</a>.
 
 **Note:**Even though this is a newer `Obq_Fresnel`, older `Obq_Fresnel` nodes will give the same look. You can press the "Load" preset button to update the look.
 
