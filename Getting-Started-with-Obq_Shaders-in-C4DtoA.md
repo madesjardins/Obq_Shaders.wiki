@@ -14,11 +14,11 @@ Here is a step by step guide to help artists install and use the Obq_Shaders wit
 
 **On Windows:**
 
-Copy the "`Obq_Shaders\cinema4d\metadata\Obq_Shaders__Core__a4_2_13_3.mtd` file into:
+Copy the "`Obq_Shaders\cinema4d\metadata\Obq_Shaders__Core__<Arnold Version>.mtd` file into:
 
     C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\shaders\
 
-Copy the shader .dll file from `Obq_Shaders\bin\a4_2_13_x\Obq_Shaders__Core__a4_2_13_3.dll` to:
+Copy the shader .dll file from `Obq_Shaders\bin\a4_2_13_x\Obq_Shaders__Core__<Arnold Version>.dll` to:
 
     C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\shaders\
 
@@ -32,11 +32,11 @@ Copy all of the file that are inside the `Obq_Shaders\cinema4d\res\strings_us\de
 
 **On macOS:**
 
-Copy the "`Obq_Shaders/cinema4d/metadata/Obq_Shaders__Core__a4_2_13_3.mtd` file into:
+Copy the "`Obq_Shaders/cinema4d/metadata/Obq_Shaders__Core__<Arnold Version>.mtd` file into:
 
     /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/shaders/
 
-Copy the shader .dylib file from `Obq_Shaders/bin/a4_2_13_x/Obq_Shaders__Core__a4_2_13_3.dylib` to:
+Copy the shader .dylib file from `Obq_Shaders/bin/<Arnold Version>/Obq_Shaders__Core__<Arnold Version>.dylib` to:
 
     /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/shaders/
 
