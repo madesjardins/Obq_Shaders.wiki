@@ -1,4 +1,4 @@
-Here is a step by step guide to help artists install and use the Obq_Shaders with Cinema4D R18 and C4DtoA. 
+Here is a step by step guide to help artists install and use the Obq_Shaders with Cinema4D and C4DtoA. 
 
 **Note:** The C4DtoA port of the shaders are still a work in progress so some rendering features might not fully match what is accessible in SItoA or MtoA.
 
@@ -16,37 +16,37 @@ Here is a step by step guide to help artists install and use the Obq_Shaders wit
 
 Copy the "`Obq_Shaders\cinema4d\metadata\Obq_Shaders__Core__<Arnold Version>.mtd` file into:
 
-    C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\shaders\
+    C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\shaders\
 
 Copy the shader .dll file from `Obq_Shaders\bin\a4_2_13_x\Obq_Shaders__Core__<Arnold Version>.dll` to:
 
-    C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\shaders\
+    C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\shaders\
 
 Copy the all of files that are inside the `Obq_Shaders\cinema4d\res\description\` folder into:
 
-    C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\res\description\
+    C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\res\description\
 
 Copy all of the file that are inside the `Obq_Shaders\cinema4d\res\strings_us\description` folder into:
 
-    C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\res\strings_us\description
+    C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\res\strings_us\description
 
 **On macOS:**
 
 Copy the "`Obq_Shaders/cinema4d/metadata/Obq_Shaders__Core__<Arnold Version>.mtd` file into:
 
-    /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/shaders/
+    /Applications/MAXON/CINEMA 4D <Cinema4D Version>/plugins/C4DtoA/shaders/
 
 Copy the shader .dylib file from `Obq_Shaders/bin/<Arnold Version>/Obq_Shaders__Core__<Arnold Version>.dylib` to:
 
-    /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/shaders/
+    /Applications/MAXON/CINEMA 4D <Cinema4D Version>/plugins/C4DtoA/shaders/
 
 Copy the all of files that are inside the `Obq_Shaders/cinema4d/res/description/` folder into:
 
-    /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/res/description/
+    /Applications/MAXON/CINEMA 4D <Cinema4D Version>/plugins/C4DtoA/res/description/
 
 Copy all of the file that are inside the `Obq_Shaders/cinema4d/res/strings_us/description` folder into:
 
-    /Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/res/strings_us/description
+    /Applications/MAXON/CINEMA 4D <Cinema4D Version>/plugins/C4DtoA/res/strings_us/description
 
 
 ***
@@ -55,11 +55,11 @@ Copy all of the file that are inside the `Obq_Shaders/cinema4d/res/strings_us/de
 
 **On Windows:**
 
-    %PATH%=C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\arnold\bin
+    %PATH%=C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\arnold\bin
 
 **On macOS:**
 
-    $PATH=/Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/arnold/bin
+    $PATH=/Applications/MAXON/CINEMA 4D <Cinema4D Version>/plugins/C4DtoA/arnold/bin
 
 Having Arnold's kick program in your PATH variable will allow you to render Arnold `.ass` scene exports from Cinema4D using the `kick.exe` program from the terminal. This set up also makes it easier to use the C4DtoA provided Arnold standalone program from inside a render farm controller program.
 
@@ -69,11 +69,11 @@ Having Arnold's kick program in your PATH variable will allow you to render Arno
 
 **On Windows:**
 
-    %ARNOLD_PLUGIN_PATH%=C:\Program Files\MAXON\CINEMA 4D R18\plugins\C4DtoA\shaders
+    %ARNOLD_PLUGIN_PATH%=C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\shaders
 
 **On macOS:**
 
-    $ARNOLD_PLUGIN_PATH=/Applications/MAXON/CINEMA 4D R18/plugins/C4DtoA/shaders
+    $ARNOLD_PLUGIN_PATH=/Applications/MAXON/CINEMA 4D <Cinema4D Version>/plugins/C4DtoA/shaders
     
 ***
 
