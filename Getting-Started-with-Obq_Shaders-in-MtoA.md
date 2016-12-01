@@ -16,23 +16,23 @@ Here is a guide to help artists install and use the Obq_Shaders with Maya and Mt
 
 Install the [Microsoft Visual C++ 2010 redistributable package (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=14632) if you don't already have it on your system.
 
-Copy the contents of the "Obq_Shaders\maya\metadata\" folder into:
+Copy the contents of the "`Obq_Shaders\maya\metadata\`" folder into:
 
     C:\solidangle\mtoadeploy\<Maya Version>\shaders\
 
-Copy the contents of the "Obq_Shaders\maya\ae\" folder into:
+Copy the contents of the "`Obq_Shaders\maya\ae\`" folder into:
 
     C:\solidangle\mtoadeploy\<Maya Version>\scripts\mtoa\ui\ae\
 
-Copy the contents of the "Obq_Shaders\maya\icons\" folder into:
+Copy the contents of the "`Obq_Shaders\maya\icons\`" folder into:
 
     C:\solidangle\mtoadeploy\<Maya Version>\icons\
 
-Copy the contents of the "Obq_Shaders\maya\attrPresets\" folder into:
+Copy the contents of the "`Obq_Shaders\maya\attrPresets\`" folder into:
 
     C:\Users\<User Account>\Documents\maya\<Maya Version>\presets\attrPresets\
 
-Copy the .dll shaders from inside the "Obq_Shaders\bin\<Arnold Version>\" folder into:
+Copy the .dll shaders from inside the "`Obq_Shaders\bin\<Arnold Version>\`" folder into:
 
     C:\solidangle\mtoadeploy\<Maya Version>\shaders\
 
@@ -47,19 +47,19 @@ If you don't own a copy of DarkTree, you can download some DarkTree files here:
 
 **On macOS:**
 
-Copy the contents of the "Obq_Shaders/maya/metadata/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/metadata/`" folder into:
 
     /Applications/solidangle/mtoa/<Maya Version>/shaders/
 
-Copy the contents of the "Obq_Shaders/maya/ae/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/ae/`" folder into:
 
     /Applications/solidangle/mtoa/<Maya Version>/scripts/mtoa/ui/ae/
 
-Copy the contents of the "Obq_Shaders/maya/icons/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/icons/`" folder into:
 
     /Applications/solidangle/mtoa/<Maya Version>/icons/
 
-Copy the contents of the "Obq_Shaders/maya/attrPresets/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/attrPresets/`" folder into:
 
     ~/Library/Preferences/Autodesk/maya/<Maya Version>/presets/attrPresets
 
@@ -69,19 +69,19 @@ Copy the .dylib shaders from inside the "`Obq_Shaders/bin/<Arnold Version>/`" fo
 
 **On Linux:**
 
-Copy the contents of the "Obq_Shaders/maya/metadata/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/metadata/`" folder into:
 
     /opt/solidangle/mtoa/<Maya Version>/shaders/
 
-Copy the contents of the "Obq_Shaders/maya/ae/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/ae/`" folder into:
 
     /opt/solidangle/mtoa/<Maya Version>/scripts/mtoa/ui/ae/
 
-Copy the contents of the "Obq_Shaders/maya/icons/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/icons/`" folder into:
 
     /opt/solidangle/mtoa/<Maya Version>/icons/
 
-Copy the contents of the "Obq_Shaders/maya/attrPresets/" folder into:
+Copy the contents of the "`Obq_Shaders/maya/attrPresets/`" folder into:
 
     /home/<User Account>/maya/<Maya Version>/presets/attrPresets/
 
