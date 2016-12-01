@@ -63,7 +63,7 @@ Copy the contents of the "Obq_Shaders/maya/attrPresets/" folder into:
 
     ~/Library/Preferences/Autodesk/maya/<Maya Version>/presets/attrPresets
 
-Copy the .dylib shaders from inside the "Obq_Shaders/bin/<Arnold Version>/" folder into:
+Copy the .dylib shaders from inside the "`Obq_Shaders/bin/<Arnold Version>/`" folder into:
 
     /Applications/solidangle/mtoa/<Maya Version>/shaders/
 
@@ -85,7 +85,7 @@ Copy the contents of the "Obq_Shaders/maya/attrPresets/" folder into:
 
     /home/<User Account>/maya/<Maya Version>/presets/attrPresets/
 
-Copy the .so shaders from inside the "Obq_Shaders/bin/<Arnold Version>/" folder into:
+Copy the .so shaders from inside the "`Obq_Shaders/bin/<Arnold Version>/`" folder into:
 
     /opt/solidangle/mtoa/<Maya Version>/shaders/
 
