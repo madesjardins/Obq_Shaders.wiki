@@ -18,7 +18,7 @@ Copy the "`Obq_Shaders\cinema4d\metadata\Obq_Shaders__Core__<Arnold Version>.mtd
 
     C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\shaders\
 
-Copy the shader .dll file from `Obq_Shaders\bin\a4_2_13_x\Obq_Shaders__Core__<Arnold Version>.dll` to:
+Copy the shader .dll file from `Obq_Shaders\bin\<Arnold Version>\Obq_Shaders__Core__<Arnold Version>.dll` to:
 
     C:\Program Files\MAXON\CINEMA 4D <Cinema4D Version>\plugins\C4DtoA\shaders\
 
