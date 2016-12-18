@@ -163,7 +163,27 @@ Version&gt;/shaders". </td>
 <td> [OSX] </td>
 </tr>
 </table>
+  
+## MAXtoA Beta (not yet fully integrated): ##
 
+<table class="install">
+<tr>
+<td>Copy the content of "3dsmax\metadata" into </td>
+<td>"C:\Program Files\Autodesk\3ds Max 
+&lt;Max Version&gt;\Plugins\en-US".</td>
+<td> [Windows] </td>
+</tr>
+</table>  
+  
+<table class="install">
+<tr>
+<td> Copy the .dll </td>
+<td> in "bin" </td>
+<td>C:\Program Files\Autodesk\3ds Max 
+&lt;Max Version&gt;\plugins </td>
+<td> [Windows] </td>
+</tr>
+</table>
 
 ## C4DtoA (not yet fully integrated): ##
 
