@@ -1,3 +1,9 @@
+### 2017-05-10 ###
+
+Added Arnold5 branch.
+
+Obq_Shaders__core__a5_0_0_2.dll only contains `Obq_LensDistortion` for now, but will slowly add more.
+
 ### 2016-11-25 ###
 
 Fix Illuminant D60 XYZ values.
