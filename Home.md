@@ -22,16 +22,17 @@ The help files are in great need of your nice renders. If you're using an Obq_Sh
 
 ## Development News ##
 
+[2017-05-10]
+
+- Added Arnold5 branch.
+- Obq_Shaders__core__a5_0_0_2.dll only contains Obq_LensDistortion for now, but will slowly add more.
+
+
 [2016-11-25]
 
 - Fix Illuminant D60 XYZ values.
 - New build for Arnold 4.2.16.0 - win, linux, osx - SITOA 3.16 & MTOA 1.4.1
 - Online GitHub Wiki pages added
-
-[2016-03-27]
-
-- `Obq_StereoLens` and `Obq_KettleUVStereoLens` "View Mode" parameters do not conflict with Maya parameter anymore.
-- 3DE distortion models do not conflict anymore. (LDPK 1.8.1)
 
 For a list of revisions to the `Obq_Shaders` check out the [News page](https://github.com/madesjardins/Obq_Shaders/wiki/News).
 
